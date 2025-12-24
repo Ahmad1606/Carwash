@@ -1,0 +1,6 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* App extras */
+.sidebar {
+    min-height: calc(100vh - 56px);
+}
